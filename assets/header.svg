@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Akash Kore, Senior Software Engineer, Java backend and AI platforms">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#0f2a47"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.12"/>
+    </pattern>
+    <style>
+      .name { font: 700 54px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #f8fafc; letter-spacing: -0.5px; }
+      .role { font: 500 22px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #cbd5e1; }
+      .mono { font: 500 15px 'SFMono-Regular', Menlo, Consolas, monospace; fill: #5eead4; }
+      .meta { font: 400 15px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #94a3b8; }
+      .node { fill: #2dd4bf; }
+      .edge { stroke: #2dd4bf; stroke-opacity: 0.35; stroke-width: 1.4; }
+      .pulse { animation: pulse 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .d1 { animation-delay: 0.4s; } .d2 { animation-delay: 0.9s; } .d3 { animation-delay: 1.5s; } .d4 { animation-delay: 2.1s; }
+      .flow { stroke-dasharray: 6 10; animation: flow 2.4s linear infinite; }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.45; transform: scale(1); } 50% { opacity: 1; transform: scale(1.35); } }
+      @keyframes flow { to { stroke-dashoffset: -32; } }
+      @keyframes blink { 50% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .pulse, .flow, .cursor { animation: none; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="280" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="14" fill="url(#dots)"/>
+  <rect width="1200" height="280" rx="14" fill="url(#glow)"/>
+
+  <!-- service graph -->
+  <g transform="translate(860 40)">
+    <line class="edge flow" x1="40" y1="60" x2="160" y2="30"/>
+    <line class="edge flow" x1="40" y1="60" x2="130" y2="140"/>
+    <line class="edge flow" x1="160" y1="30" x2="270" y2="90"/>
+    <line class="edge flow" x1="130" y1="140" x2="270" y2="90"/>
+    <line class="edge flow" x1="130" y1="140" x2="230" y2="190"/>
+    <line class="edge" x1="160" y1="30" x2="130" y2="140"/>
+    <circle class="node pulse" cx="40" cy="60" r="7"/>
+    <circle class="node pulse d1" cx="160" cy="30" r="6"/>
+    <circle class="node pulse d2" cx="130" cy="140" r="8"/>
+    <circle class="node pulse d3" cx="270" cy="90" r="7"/>
+    <circle class="node pulse d4" cx="230" cy="190" r="5"/>
+  </g>
+
+  <text x="64" y="74" class="mono">// senior software engineer · pune, india<tspan class="cursor"> _</tspan></text>
+  <text x="64" y="138" class="name">Akash Kore</text>
+  <text x="64" y="180" class="role">Java backends · Distributed systems · Governed AI agent platforms</text>
+  <text x="64" y="226" class="meta">Java 21 · Spring Boot · Vert.x · Kafka · PostgreSQL · Redis · AWS · GCP</text>
+  <rect x="64" y="244" width="56" height="3" rx="1.5" fill="#2dd4bf"/>
+</svg>
