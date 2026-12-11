@@ -59,6 +59,26 @@ var me = new Engineer(
 - **MindTeck Technology** · Software Engineer · *Aug 2023 – Jun 2024* · Warehouse management backend (Java 11, Spring, Hibernate), +30% throughput
 - **NetCracker Technology** · Software Engineer · *Sep 2022 – Jul 2023* · Telecom online charging system: Balance Transfer plugin handling millions of transactions
 
+### GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akashkore5/akashkore5/output/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akashkore5/akashkore5/output/stats-light.svg" />
+    <img src="https://raw.githubusercontent.com/akashkore5/akashkore5/output/stats-dark.svg" alt="Contribution stats: contributions in the last 12 months, all time, active days and longest streak" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akashkore5/akashkore5/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akashkore5/akashkore5/output/snake-light.svg" />
+    <img src="https://raw.githubusercontent.com/akashkore5/akashkore5/output/snake-dark.svg" alt="Animated snake eating the contribution graph" width="100%" />
+  </picture>
+</p>
+
+<p align="center"><sub>Includes private work. Refreshed daily by a GitHub Action in this repo.</sub></p>
+
 ### Outside work
 
 I learn by building on weekends. Two of my hobby projects are [KhetiSetu](https://khetisetu.com), an AI farming assistant built with Spring Boot and LangGraph4j, and [DevExCode](https://devexcode.com), a practice platform for developers.
