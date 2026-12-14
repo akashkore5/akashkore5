@@ -57,7 +57,7 @@ var me = new Engineer(
 
 - **Zaggle** · Senior Software Engineer, Java Backend · *Jul 2024 – present* · Pune
 - **MindTeck Technology** · Software Engineer · *Aug 2023 – Jun 2024* · Warehouse management backend (Java 11, Spring, Hibernate), +30% throughput
-- **NetCracker Technology** · Software Engineer · *Sep 2022 – Jul 2023* · Telecom online charging system: Balance Transfer plugin handling millions of transactions
+- **NetCracker Technology** · Software Engineer · *Sep 2022 – Aug 2023* · Telecom online charging system: Balance Transfer plugin handling millions of transactions
 
 ### GitHub activity
 
